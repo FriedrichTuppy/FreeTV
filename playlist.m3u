@@ -1,5 +1,11 @@
 #EXTM3U
 
+#EXTINF:-1 tvg-id="ORF1.at" group-title="Österreich",ORF 1 HD
+https://orf1.mdn.ors.at/out/u/orf1/q6a/manifest_6.m3u8
+
+#EXTINF:-1 tvg-id="ORF2.at" group-title="Österreich",ORF 2 HD
+https://orf2.mdn.ors.at/out/u/orf2/qxb/manifest.m3u8
+
 #EXTINF:-1 tvg-id="ORFIII.at" tvg-logo="https://i.imgur.com/6BuiUE7.png" group-title="Österreich",ORF III
 https://orf3.mdn.ors.at/orf/orf3/qxa/manifest.m3u8
 
@@ -21,9 +27,6 @@ https://zdf-hls-18.akamaized.net/hls/live/2016501/dach/veryhigh/master.m3u8
 #EXTINF:-1 tvg-id="ARDalpha.de" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/ARD_alpha.svg/500px-ARD_alpha.svg.png" group-title="Kultur",ARD alpha
 https://mcdn.br.de/br/fs/ard_alpha/hls/de/master.m3u8
 
-#EXTINF:-1 tvg-id="Oe24TV.at" tvg-logo="https://i.imgur.com/8UTkcPn.png" group-title="Nachrichten",oe24.TV
-https://oe24.mdn.ors.at/live/eds/oe24tv_hd/hls_nodrm/oe24tv_hd-nodrm.m3u8
-
 #EXTINF:-1 tvg-id="Welt.de" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Welt_TV_Logo_2016.svg/500px-Welt_TV_Logo_2016.svg.png" group-title="Nachrichten",WELT
 https://w-live2weltcms.akamaized.net/hls/live/2041019/Welt-LivePGM/index.m3u8
 
@@ -38,12 +41,6 @@ https://zdf-hls-19.akamaized.net/hls/live/2016502/de/veryhigh/master.m3u8
 
 #EXTINF:-1 tvg-id="ZDFneo.de" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/ZDFneo2017_Logo.svg/500px-ZDFneo2017_Logo.svg.png" group-title="Deutschland",ZDFneo
 https://zdf-hls-16.akamaized.net/hls/live/2016499/de/veryhigh/master.m3u8
-
-#EXTINF:-1 tvg-id="ORF1.at" group-title="Österreich",ORF 1 HD
-https://orf1.mdn.ors.at/out/u/orf1/q6a/manifest_6.m3u8
-
-#EXTINF:-1 tvg-id="ORF2.at" group-title="Österreich",ORF 2 HD
-https://orf2.mdn.ors.at/out/u/orf2/qxb/manifest.m3u8
 
 #EXTINF:-1 tvg-id="ORFSportPlus.at" group-title="Österreich",ORF Sport+
 https://orfs.mdn.ors.at/out/u/orfs/q6a/manifest_6.m3u8
