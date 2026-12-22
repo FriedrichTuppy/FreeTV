@@ -38,3 +38,21 @@ https://zdf-hls-19.akamaized.net/hls/live/2016502/de/veryhigh/master.m3u8
 
 #EXTINF:-1 tvg-id="ZDFneo.de" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/ZDFneo2017_Logo.svg/500px-ZDFneo2017_Logo.svg.png" group-title="Deutschland",ZDFneo
 https://zdf-hls-16.akamaized.net/hls/live/2016499/de/veryhigh/master.m3u8
+
+#EXTINF:-1 tvg-id="ORF1.at" group-title="Österreich",ORF 1 HD
+https://orf1.mdn.ors.at/out/u/orf1/q6a/manifest_6.m3u8
+
+#EXTINF:-1 tvg-id="ORF2.at" group-title="Österreich",ORF 2 HD
+https://orf2.mdn.ors.at/out/u/orf2/qxb/manifest.m3u8
+
+#EXTINF:-1 tvg-id="ORFSportPlus.at" group-title="Österreich",ORF Sport+
+https://orfs.mdn.ors.at/out/u/orfs/q6a/manifest_6.m3u8
+
+#EXTINF:-1 tvg-id="KroneTV.at" group-title="Nachrichten",Krone TV
+https://kronetv.mdn.ors.at/live/eds/kronetv_hd/hls3_nodrm/kronetv_hd-nodrm.m3u8
+
+#EXTINF:-1 tvg-id="RedBullTV.at" group-title="Sport & Abenteuer",Red Bull TV
+https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8
+
+#EXTINF:-1 group-title="Österreich",DORF TV Linz
+https://stream.openplayout.org/hls/dorf_high/index.m3u8
