@@ -54,5 +54,31 @@ https://kronetv.mdn.ors.at/live/eds/kronetv_hd/hls3_nodrm/kronetv_hd-nodrm.m3u8
 #EXTINF:-1 tvg-id="RedBullTV.at" group-title="Sport & Abenteuer",Red Bull TV
 https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8
 
+wenn möglich ergänze: BR Fernsehen, SWR Fernsehen, MDR Fernsehen, WDR Fernsehen, NDR Fernsehen, ARTE Concert, Stingray Classica, Mezzo,BBC News, Euronews Deutsch, PULS 24,ATV
+
 #EXTINF:-1 group-title="Österreich",DORF TV Linz
 https://stream.openplayout.org/hls/dorf_high/index.m3u8
+
+#EXTINF:-1 tvg-id="StingrayClassica.ca" group-title="Musik",Stingray Classica
+https://lotus.stingray.com/manifest/classica-cla008-montreal/samsungtvplus/master.m3u8
+
+#EXTINF:-1 tvg-id="EuronewsGerman.fr" group-title="Nachrichten",Euronews Deutsch
+https://rakuten-euronews-5-de.samsung.wurl.com/manifest/playlist.m3u8
+
+#EXTINF:-1 tvg-id="HR.de" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/hr.png" group-title="Regionalprogramme",hr-fernsehen
+https://hrhlsde.akamaized.net/hls/live/2024526/hrhlsde/master.m3u8
+
+#EXTINF:-1 tvg-id="rbbBerlin.de" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/rbbhd.png" group-title="Regionalprogramme",rbb Fernsehen Berlin
+https://rbb-hls-berlin.akamaized.net/hls/live/2017824/rbb_berlin/master.m3u8
+
+#EXTINF:-1 tvg-id="SRFernsehen.de" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/srhd.png" group-title="Regionalprogramme",SR Fernsehen
+https://srfs.akamaized.net/hls/live/689649/srfsgeo/index.m3u8
+
+#EXTINF:-1 tvg-id="BBCEarth.uk@US" group-title="Test",BBC Earth (English)
+https://amg00793-amg00793c6-xumo-us-2669.playouts.now.amagi.tv/BBCStudios-BBCEarthA-hls/playlist.m3u8
+
+#EXTINF:-1 group-title="Test",Museum TV (Français)
+https://live2.creacast.com/museum-france/smil:museum-france.smil/master.m3u8
+
+#EXTINF:-1 group-title="Geschichte",Timeline – World History
+https://lds-timeline-rakuten.amagi.tv/playlist.m3u8
